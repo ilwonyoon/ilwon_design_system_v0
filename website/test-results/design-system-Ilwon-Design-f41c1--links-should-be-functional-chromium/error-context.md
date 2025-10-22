@@ -1,0 +1,142 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - link "Ilwon" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - heading "Ilwon" [level=1] [ref=e6]
+        - navigation [ref=e7]:
+          - generic [ref=e8]:
+            - heading "Foundations" [level=2] [ref=e9]
+            - list [ref=e10]:
+              - listitem [ref=e11]:
+                - link "Getting Started" [active] [ref=e12] [cursor=pointer]:
+                  - /url: /foundations
+              - listitem [ref=e13]:
+                - link "Color System" [ref=e14] [cursor=pointer]:
+                  - /url: /foundations/color
+              - listitem [ref=e15]:
+                - link "Typography" [ref=e16] [cursor=pointer]:
+                  - /url: /foundations/typography
+              - listitem [ref=e17]:
+                - link "Spacing" [ref=e18] [cursor=pointer]:
+                  - /url: /foundations/spacing
+              - listitem [ref=e19]:
+                - link "Radius" [ref=e20] [cursor=pointer]:
+                  - /url: /foundations/radius
+              - listitem [ref=e21]:
+                - link "Shadows & Elevation" [ref=e22] [cursor=pointer]:
+                  - /url: /foundations/shadows
+              - listitem [ref=e23]:
+                - link "Motion & Animation" [ref=e24] [cursor=pointer]:
+                  - /url: /foundations/motion
+          - generic [ref=e25]:
+            - heading "Components" [level=2] [ref=e26]
+            - list [ref=e27]:
+              - listitem [ref=e28]:
+                - link "Overview" [ref=e29] [cursor=pointer]:
+                  - /url: /components
+              - listitem [ref=e30]:
+                - link "Button" [ref=e31] [cursor=pointer]:
+                  - /url: /components/button
+              - listitem [ref=e32]:
+                - link "Input" [ref=e33] [cursor=pointer]:
+                  - /url: /components/input
+              - listitem [ref=e34]:
+                - link "Card" [ref=e35] [cursor=pointer]:
+                  - /url: /components/card
+          - generic [ref=e36]:
+            - heading "Tokens" [level=2] [ref=e37]
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - link "Overview" [ref=e40] [cursor=pointer]:
+                  - /url: /tokens
+              - listitem [ref=e41]:
+                - link "Color Tokens" [ref=e42] [cursor=pointer]:
+                  - /url: /tokens/color
+              - listitem [ref=e43]:
+                - link "Spacing Tokens" [ref=e44] [cursor=pointer]:
+                  - /url: /tokens/spacing
+              - listitem [ref=e45]:
+                - link "Typography Tokens" [ref=e46] [cursor=pointer]:
+                  - /url: /tokens/typography
+    - main [ref=e47]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - heading "Foundations" [level=1] [ref=e51]
+          - paragraph [ref=e52]: Design foundations provide the core values and design decisions that inform all components and patterns. Start here to understand the design system's principles and core building blocks.
+        - generic [ref=e53]:
+          - link "Color System Explore the minimalist color palette with semantic color tokens." [ref=e54] [cursor=pointer]:
+            - /url: /foundations/color
+            - generic [ref=e55]:
+              - heading "Color System" [level=2] [ref=e56]
+              - paragraph [ref=e57]: Explore the minimalist color palette with semantic color tokens.
+          - link "Typography View the complete typography scale with font sizes and weights." [ref=e58] [cursor=pointer]:
+            - /url: /foundations/typography
+            - generic [ref=e59]:
+              - heading "Typography" [level=2] [ref=e60]
+              - paragraph [ref=e61]: View the complete typography scale with font sizes and weights.
+          - link "Spacing Learn the 8px-based spacing scale and its usage guidelines." [ref=e62] [cursor=pointer]:
+            - /url: /foundations/spacing
+            - generic [ref=e63]:
+              - heading "Spacing" [level=2] [ref=e64]
+              - paragraph [ref=e65]: Learn the 8px-based spacing scale and its usage guidelines.
+          - link "Radius Explore border radius tokens from 0px to 48px." [ref=e66] [cursor=pointer]:
+            - /url: /foundations/radius
+            - generic [ref=e67]:
+              - heading "Radius" [level=2] [ref=e68]
+              - paragraph [ref=e69]: Explore border radius tokens from 0px to 48px.
+          - link "Shadows & Elevation Understand the elevation system and shadow hierarchy." [ref=e70] [cursor=pointer]:
+            - /url: /foundations/shadows
+            - generic [ref=e71]:
+              - heading "Shadows & Elevation" [level=2] [ref=e72]
+              - paragraph [ref=e73]: Understand the elevation system and shadow hierarchy.
+          - link "Motion & Animation Learn about motion timings and animation guidelines." [ref=e74] [cursor=pointer]:
+            - /url: /foundations/motion
+            - generic [ref=e75]:
+              - heading "Motion & Animation" [level=2] [ref=e76]
+              - paragraph [ref=e77]: Learn about motion timings and animation guidelines.
+        - generic [ref=e78]:
+          - heading "Getting Started" [level=2] [ref=e79]
+          - paragraph [ref=e80]: "The Ilwon Design System is built on a foundation of core design values. Here's what you need to know:"
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - generic [ref=e83]: "1."
+              - generic [ref=e84]:
+                - text: Start with
+                - strong [ref=e85]: Color System
+                - text: to understand our minimalist palette
+            - listitem [ref=e86]:
+              - generic [ref=e87]: "2."
+              - generic [ref=e88]:
+                - text: Review
+                - strong [ref=e89]: Typography
+                - text: for text hierarchy and sizing
+            - listitem [ref=e90]:
+              - generic [ref=e91]: "3."
+              - generic [ref=e92]:
+                - text: Learn
+                - strong [ref=e93]: Spacing
+                - text: and how to maintain consistency with the 8px grid
+            - listitem [ref=e94]:
+              - generic [ref=e95]: "4."
+              - generic [ref=e96]: Explore remaining foundations to understand the complete system
+        - generic [ref=e97]:
+          - heading "Design Philosophy" [level=2] [ref=e98]
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - heading "Minimalism with Premium Feel" [level=3] [ref=e101]
+              - paragraph [ref=e102]: We embrace simplicity with a restrained palette, generous whitespace, and carefully considered details. The design system feels premium through clarity and confidence, not decoration.
+            - generic [ref=e103]:
+              - heading "Accessibility First" [level=3] [ref=e104]
+              - paragraph [ref=e105]: Every design decision considers accessibility. We ensure WCAG AA compliance, keyboard navigation, and screen reader support across all components and patterns.
+            - generic [ref=e106]:
+              - heading "Consistency through Tokens" [level=3] [ref=e107]
+              - paragraph [ref=e108]: Design tokens are the single source of truth. By using tokens for colors, spacing, typography, and more, we ensure consistency across all platforms and implementations.
+  - button "Open Next.js Dev Tools" [ref=e114] [cursor=pointer]:
+    - img [ref=e115]
+  - alert [ref=e118]
+```

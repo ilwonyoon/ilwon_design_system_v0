@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Color - Primitive */
+  --ilwon-color-white: #FFFFFF;
+  --ilwon-color-black: #000000;
+  --ilwon-color-gray-50: #FAFAFA;
+  --ilwon-color-gray-100: #F5F5F5;
+  --ilwon-color-gray-200: #EEEEEE;
+  --ilwon-color-gray-300: #E0E0E0;
+  --ilwon-color-gray-400: #BDBDBD;
+  --ilwon-color-gray-500: #9E9E9E;
+  --ilwon-color-gray-600: #757575;
+  --ilwon-color-gray-700: #616161;
+  --ilwon-color-gray-800: #424242;
+  --ilwon-color-gray-900: #212121;
+  --ilwon-color-state-success: #007A33;
+  --ilwon-color-state-warning: #E07A1E;
+  --ilwon-color-state-error: #D32F2F;
+
+  /* Color - Semantic */
+  --ilwon-bg-primary: var(--ilwon-color-white);
+  --ilwon-bg-secondary: var(--ilwon-color-gray-50);
+  --ilwon-text-primary: var(--ilwon-color-gray-900);
+  --ilwon-text-secondary: var(--ilwon-color-gray-700);
+  --ilwon-text-inverse: var(--ilwon-color-white);
+  --ilwon-border-default: var(--ilwon-color-gray-300);
+  --ilwon-border-focus: var(--ilwon-color-black);
+
+  /* Spacing */
+  --ilwon-space-xs: 4px;
+  --ilwon-space-sm: 8px;
+  --ilwon-space-md: 16px;
+  --ilwon-space-lg: 24px;
+  --ilwon-space-xl: 32px;
+  --ilwon-space-2xl: 40px;
+  --ilwon-space-3xl: 64px;
+
+  /* Button Padding */
+  --ilwon-button-padding-sm: 4px 12px;
+  --ilwon-button-padding-md: 8px 16px;
+  --ilwon-button-padding-lg: 12px 20px;
+
+  /* Typography */
+  --ilwon-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ilwon-font-size-100: 12px;
+  --ilwon-font-size-200: 14px;
+  --ilwon-font-size-300: 16px;
+  --ilwon-font-size-400: 20px;
+  --ilwon-font-size-500: 24px;
+  --ilwon-font-size-600: 32px;
+  --ilwon-font-size-700: 40px;
+  --ilwon-font-size-800: 56px;
+  --ilwon-font-weight-regular: 400;
+  --ilwon-font-weight-medium: 500;
+  --ilwon-font-weight-bold: 700;
+  --ilwon-line-height-tight: 1.2;
+  --ilwon-line-height-normal: 1.4;
+  --ilwon-line-height-relaxed: 1.5;
+
+  /* Sizing */
+  --ilwon-icon-xs: 16px;
+  --ilwon-icon-sm: 20px;
+  --ilwon-icon-md: 24px;
+  --ilwon-icon-lg: 32px;
+  --ilwon-tap-target-minimum: 44px;
+  --ilwon-tap-target-default: 48px;
+  --ilwon-button-height-sm: 28px;
+  --ilwon-button-height-md: 40px;
+  --ilwon-button-height-lg: 48px;
+
+  /* Radius */
+  --ilwon-corner-button: 12px;
+  --ilwon-corner-card: 12px;
+  --ilwon-corner-modal: 16px;
+  --ilwon-corner-pill: 48px;
+
+  /* Shadow */
+  --ilwon-shadow-none: none;
+  --ilwon-shadow-xs: 0 1px 4px 0 rgba(0, 0, 0, 0.1);
+  --ilwon-shadow-sm: 0 4px 8px 0 rgba(0, 0, 0, 0.1);
+  --ilwon-shadow-md: 0 8px 16px 0 rgba(0, 0, 0, 0.1);
+  --ilwon-shadow-lg: 0 12px 24px 0 rgba(0, 0, 0, 0.1);
+  --ilwon-elevation-raised: var(--ilwon-shadow-sm);
+  --ilwon-elevation-overlay: var(--ilwon-shadow-md);
+  --ilwon-elevation-modal: var(--ilwon-shadow-lg);
+
+  /* Motion */
+  --ilwon-motion-fast: 100ms;
+  --ilwon-motion-medium: 150ms;
+  --ilwon-motion-hover-easing: ease-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--ilwon-font-family-base);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--ilwon-bg-primary);
+  color: var(--ilwon-text-primary);
+  line-height: var(--ilwon-line-height-normal);
+  font-weight: var(--ilwon-font-weight-regular);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: var(--ilwon-font-weight-bold);
+  line-height: var(--ilwon-line-height-tight);
+}
+
+h1 {
+  font-size: var(--ilwon-font-size-800);
+  margin-bottom: var(--ilwon-space-lg);
+}
+
+h2 {
+  font-size: var(--ilwon-font-size-700);
+  margin-bottom: var(--ilwon-space-md);
+}
+
+h3 {
+  font-size: var(--ilwon-font-size-600);
+  margin-bottom: var(--ilwon-space-md);
+}
+
+p {
+  margin-bottom: var(--ilwon-space-md);
+  line-height: var(--ilwon-line-height-relaxed);
+}
+
+code,
+pre {
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  background-color: var(--ilwon-color-gray-100);
+  border-radius: var(--ilwon-corner-button);
+  padding: var(--ilwon-space-sm);
+}
+
+pre {
+  padding: var(--ilwon-space-md);
+  overflow-x: auto;
+}
+
+a {
+  color: var(--ilwon-color-black);
+  text-decoration: none;
+  transition: color var(--ilwon-motion-medium) var(--ilwon-motion-hover-easing);
+}
+
+a:hover {
+  color: var(--ilwon-color-gray-600);
+}

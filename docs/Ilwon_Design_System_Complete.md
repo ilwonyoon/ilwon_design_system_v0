@@ -1,8 +1,9 @@
 # Ilwon Design System: Complete Master Reference
 
-> **Version**: 1.0
-> **Status**: Production Ready (100/100 Complete)
+> **Version**: 1.1.0
+> **Status**: Production Ready (Updated - Black Primary Design)
 > **Purpose**: Single source of truth for all design system specifications, tokens, and implementation
+> **Key Updates**: Removed orange accent, 12px button radius, optimized button padding from Figma
 > **Copy this file to any new project** - it's self-contained and has everything you need
 
 ---
@@ -128,11 +129,11 @@ import './tokens/tokens.css'
 
 export const Button = () => (
   <button style={{
-    backgroundColor: 'var(--ilwon-bg-accent)',
-    color: 'var(--ilwon-text-inverse)',
-    padding: 'var(--ilwon-space-md)',
+    backgroundColor: 'var(--ilwon-bg-primary)',
+    color: 'var(--ilwon-text-primary)',
+    padding: 'var(--ilwon-button-padding-md)',
     borderRadius: 'var(--ilwon-corner-button)',
-    height: 'var(--ilwon-tap-target-default)',
+    height: 'var(--ilwon-button-height-md)',
   }}>
     Click me
   </button>
@@ -151,15 +152,12 @@ Save as `src/tokens/tokens.json`:
 
 ```json
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "tokens": {
     "color": {
       "primitive": {
         "white": { "value": "#FFFFFF" },
         "black": { "value": "#000000" },
-        "accent": { "value": "#FFA500" },
-        "accent-hover": { "value": "#FFB733" },
-        "accent-pressed": { "value": "#C68000" },
         "gray-50": { "value": "#FAFAFA" },
         "gray-100": { "value": "#F5F5F5" },
         "gray-200": { "value": "#EEEEEE" },
@@ -181,9 +179,7 @@ Save as `src/tokens/tokens.json`:
         "text-secondary": { "value": "{color.primitive.gray-700}" },
         "text-inverse": { "value": "{color.primitive.white}" },
         "border-default": { "value": "{color.primitive.gray-300}" },
-        "bg-accent": { "value": "{color.primitive.accent}" },
-        "bg-accent-hover": { "value": "{color.primitive.accent-hover}" },
-        "bg-accent-pressed": { "value": "{color.primitive.accent-pressed}" }
+        "border-focus": { "value": "{color.primitive.black}" }
       }
     },
     "spacing": {
@@ -204,7 +200,10 @@ Save as `src/tokens/tokens.json`:
         "space-lg": { "value": "{spacing.primitive.24}" },
         "space-xl": { "value": "{spacing.primitive.32}" },
         "space-2xl": { "value": "{spacing.primitive.40}" },
-        "space-3xl": { "value": "{spacing.primitive.64}" }
+        "space-3xl": { "value": "{spacing.primitive.64}" },
+        "button-padding-sm": { "value": "4px 12px" },
+        "button-padding-md": { "value": "8px 16px" },
+        "button-padding-lg": { "value": "12px 20px" }
       }
     },
     "sizing": {
@@ -225,7 +224,10 @@ Save as `src/tokens/tokens.json`:
         "icon-md": { "value": "{sizing.primitive.24}" },
         "icon-lg": { "value": "{sizing.primitive.32}" },
         "tap-target-minimum": { "value": "{sizing.primitive.44}" },
-        "tap-target-default": { "value": "{sizing.primitive.48}" }
+        "tap-target-default": { "value": "{sizing.primitive.48}" },
+        "button-height-sm": { "value": "28px" },
+        "button-height-md": { "value": "40px" },
+        "button-height-lg": { "value": "48px" }
       }
     },
     "radius": {
@@ -240,7 +242,7 @@ Save as `src/tokens/tokens.json`:
         "48": { "value": "48px" }
       },
       "semantic": {
-        "corner-button": { "value": "{radius.primitive.8}" },
+        "corner-button": { "value": "{radius.primitive.12}" },
         "corner-card": { "value": "{radius.primitive.12}" },
         "corner-modal": { "value": "{radius.primitive.16}" },
         "corner-pill": { "value": "{radius.primitive.48}" }
@@ -284,15 +286,12 @@ Save as `src/tokens/tokens.json`:
 Save as `src/tokens/tokens.css`:
 
 ```css
-/* Ilwon Design System - CSS Variables */
+/* Ilwon Design System - CSS Variables (v1.1.0) */
 
 :root {
   /* Color - Primitive */
   --ilwon-color-white: #FFFFFF;
   --ilwon-color-black: #000000;
-  --ilwon-color-accent: #FFA500;
-  --ilwon-color-accent-hover: #FFB733;
-  --ilwon-color-accent-pressed: #C68000;
   --ilwon-color-gray-50: #FAFAFA;
   --ilwon-color-gray-100: #F5F5F5;
   --ilwon-color-gray-200: #EEEEEE;
@@ -314,9 +313,7 @@ Save as `src/tokens/tokens.css`:
   --ilwon-text-secondary: var(--ilwon-color-gray-700);
   --ilwon-text-inverse: var(--ilwon-color-white);
   --ilwon-border-default: var(--ilwon-color-gray-300);
-  --ilwon-bg-accent: var(--ilwon-color-accent);
-  --ilwon-bg-accent-hover: var(--ilwon-color-accent-hover);
-  --ilwon-bg-accent-pressed: var(--ilwon-color-accent-pressed);
+  --ilwon-border-focus: var(--ilwon-color-black);
 
   /* Spacing */
   --ilwon-space-xs: 4px;
@@ -326,6 +323,11 @@ Save as `src/tokens/tokens.css`:
   --ilwon-space-xl: 32px;
   --ilwon-space-2xl: 40px;
   --ilwon-space-3xl: 64px;
+
+  /* Button Padding */
+  --ilwon-button-padding-sm: 4px 12px;
+  --ilwon-button-padding-md: 8px 16px;
+  --ilwon-button-padding-lg: 12px 20px;
 
   /* Typography */
   --ilwon-font-family-base: 'Inter', sans-serif;
@@ -352,8 +354,13 @@ Save as `src/tokens/tokens.css`:
   --ilwon-tap-target-minimum: 44px;
   --ilwon-tap-target-default: 48px;
 
+  /* Button Heights */
+  --ilwon-button-height-sm: 28px;
+  --ilwon-button-height-md: 40px;
+  --ilwon-button-height-lg: 48px;
+
   /* Radius */
-  --ilwon-corner-button: 8px;
+  --ilwon-corner-button: 12px;
   --ilwon-corner-card: 12px;
   --ilwon-corner-modal: 16px;
   --ilwon-corner-pill: 48px;
@@ -430,47 +437,47 @@ Due to character limits, I need to continue with the core specs. Here's the comp
 
 ### Button Component
 
-**Anatomy**: 48px height (medium default), space-md padding (16px)
+**Anatomy**: 40px height (medium default), contextual padding based on size
 
-**Size Scale**:
-- Small: 44px height, space-sm padding (8px)
-- Medium: 48px height, space-md padding (16px) ← **DEFAULT**
-- Large: 56px height, space-md padding (16px)
+**Size Scale** (Based on Figma specifications):
+- Small: 28px height, 4px vertical × 12px horizontal padding
+- Medium: 40px height, 8px vertical × 16px horizontal padding ← **DEFAULT**
+- Large: 48px height, 12px vertical × 20px horizontal padding
 
 **Button Variants**:
 
 | Variant | Background | Text | Border | Use |
 |---------|-----------|------|--------|-----|
-| Primary | bg-accent (#FFA500) | text-inverse (#FFF) | none | Main action |
-| Secondary | bg-secondary (#FAFAFA) | text-primary | border-default | Alternative |
-| Tertiary | transparent | text-accent | border-default | Link-like |
-| Ghost | transparent | text-primary | none | Minimal |
-| Danger | state-error (#D32F2F) | text-inverse | none | Destructive |
+| Primary | bg-primary (#FFF) | text-primary (#000) | 1px border-default | Main action |
+| Secondary | bg-secondary (#F5F5F5) | text-primary (#000) | 1px border-default | Alternative |
+| Tertiary | transparent | text-primary (#000) | 1px border-default | Link-like |
+| Ghost | transparent | text-primary (#000) | none | Minimal |
+| Danger | state-error (#D32F2F) | text-inverse (#FFF) | none | Destructive |
 
 **Button States**:
 
 | State | Background | Border | Motion | Duration |
 |-------|-----------|--------|--------|----------|
-| Default | Base color | none | - | - |
-| Hover | Lightened (hover variant) | none | motion-hover | 150ms |
-| Focus | Base color | border-focus (2px accent) | motion-focus | 150ms |
-| Pressed | Darker (pressed variant) | none | motion-feedback | 100ms |
-| Disabled | bg-gray-200 | none | - | - |
-| Loading | Base color | none | motion-spinner | 1000ms |
+| Default | Base color | 1px border-default | - | - |
+| Hover | bg-secondary (all variants) | 1px border-default | motion-hover | 150ms |
+| Focus | Base color | 2px border-focus (black) | motion-focus | 150ms |
+| Pressed | Base color - 5% opacity | 1px border-default | motion-feedback | 100ms |
+| Disabled | bg-gray-200 | 1px border-default | - | - |
+| Loading | Base color | 1px border-default | motion-spinner | 1000ms |
 
 ### Input Field Component
 
 **Height**: 44px minimum (tap-target-minimum)
 **Padding**: 8px horizontal (space-sm), 4px vertical (space-xs)
-**Border Radius**: 8px (corner-button)
+**Border Radius**: 12px (corner-button - updated)
 
 **Input States**:
 
 | State | Background | Border | Border Color | Text |
 |-------|-----------|--------|--------------|------|
 | Default | bg-primary (#FFF) | 1px solid | border-default (#E0E0E0) | text-primary |
-| Focus | bg-primary | 2px solid (border-focus) | color-accent (#FFA500) | text-primary |
-| Error | bg-primary | 4px solid (border-emphasis) | state-error (#D32F2F) | text-primary |
+| Focus | bg-primary | 2px solid | border-focus (#000000) | text-primary |
+| Error | bg-primary | 2px solid | state-error (#D32F2F) | text-primary |
 | Success | bg-primary | 1px solid | state-success (#007A33) | text-primary |
 | Disabled | bg-gray-100 | 1px solid | border-default | text-gray-500 |
 
@@ -543,7 +550,7 @@ Due to character limits, I need to continue with the core specs. Here's the comp
 | Link | link | aria-current (if active) |
 
 ### Focus Management
-- **Style**: 2px solid border in color-accent (#FFA500)
+- **Style**: 2px solid border in border-focus (#000000)
 - **Offset**: 2px from element edge
 - **Contrast**: Minimum 3:1 against background
 - **Always visible**: Never obscured
@@ -574,9 +581,9 @@ Due to character limits, I need to continue with the core specs. Here's the comp
 Light mode: `0 4px 8px rgba(0, 0, 0, 0.1)` (black shadow)
 Dark mode: `0 4px 8px rgba(255, 255, 255, 0.1)` (white shadow)
 
-### Accent Color (No Change Needed)
-- Orange accent (#FFA500) has 9.3:1 contrast on dark background ✅
-- No adjustment required, works perfectly in dark mode
+### Focus Color in Dark Mode
+- Focus border uses black (#000000) in light mode
+- Focus border uses white (#FFFFFF) in dark mode for sufficient contrast ✅
 
 ---
 
@@ -621,8 +628,8 @@ z-index-notification: 1700 (highest)
 |-------|---------|-----|
 | icon-default | currentColor (inherits) | Standard, text-paired |
 | icon-muted | #9E9E9E | Secondary, disabled |
-| icon-accent | #FFA500 | CTA, interactive |
-| icon-inverse | #FFFFFF | On dark/accent |
+| icon-primary | #000000 | Primary interactive |
+| icon-inverse | #FFFFFF | On dark background |
 | icon-success | #007A33 | Status success |
 | icon-error | #D32F2F | Status error |
 
@@ -686,11 +693,12 @@ Need user input?
 ### Color Selection
 
 ```
-Interactive element? → bg-accent (#FFA500)
+Interactive element? → bg-primary with border-default
 Text element? → text-primary or text-secondary
 Background? → bg-primary or bg-secondary
 Status? → state-success/error/warning
-Border? → border-default or border-accent (focused)
+Border? → border-default or border-focus (focused)
+Focused state? → 2px border in border-focus (#000000)
 ```
 
 ### Typography Selection
@@ -777,46 +785,56 @@ Examples:
 
 | Intent | Token Combo | Use Case |
 |--------|------------|----------|
-| Premium feel | corner-lg + elevation-raised + space-xl | Feature cards |
+| Premium feel | corner-card + elevation-raised + space-xl | Feature cards |
 | Minimal | border-none + shadow-none + space-sm | Data tables |
-| Modern | corner-md + motion-medium + space-md | Standard UI |
-| Prominent | bg-accent + shadow-md + size-lg | CTAs |
+| Modern | corner-button + motion-medium + space-md | Standard UI |
+| Prominent | bg-primary + border-default + shadow-md + size-lg | CTAs |
 
 ### Component Intent Mapping
 
-| Request | Component | Size | Variant | Icon |
-|---------|-----------|------|---------|------|
-| "add button" | Button | 48px | Primary | icon-md left |
-| "secondary link" | Button | 48px | Secondary | optional |
-| "close button" | Button | 48px | Ghost | icon-md center |
-| "delete" | Button | 48px | Danger | icon-sm left |
+| Request | Component | Size | Variant | Border |
+|---------|-----------|------|---------|--------|
+| "add button" | Button | medium (40px) | Primary | border-default |
+| "secondary link" | Button | medium (40px) | Secondary | border-default |
+| "close button" | Button | medium (40px) | Ghost | none |
+| "delete" | Button | medium (40px) | Danger | none |
 
 ### Constraint Rules (Non-Negotiable)
 
 | Constraint | Rule | Exception |
 |-----------|------|-----------|
-| Button height | 44px minimum | Icon-only close OK |
+| Button height | 28px minimum (small) | Icon-only close OK |
 | Touch target | 44×44px minimum | Decorative icons OK |
-| Focus state | ALWAYS include border-focus | No exceptions |
-| Disabled | NEVER use accent color | Always gray |
+| Focus state | ALWAYS include 2px border-focus | No exceptions |
+| Disabled | Use gray-200 background | Always gray |
 | Text contrast | 4.5:1 minimum | 3:1 for large (18px+) |
 | Icon min size | 16px for functional | 12px decorative OK |
+| Border radius | 12px for buttons/cards | No exceptions |
 
 ### Common Component Recipes
 
 **Primary Button**:
-- Height: 48px, Padding: 16px (space-md)
-- Background: bg-accent, Text: text-inverse + text-label
-- Border radius: 8px (corner-button), Shadow: shadow-sm
+- Height: 40px (medium), Padding: 8px vertical × 16px horizontal
+- Background: bg-primary, Text: text-primary
+- Border: 1px border-default, Border radius: 12px (corner-button)
 - Icon: 24px (icon-md) left, 12px gap
-- Hover: bg-accent-hover + elevation-raised + motion-hover
-- Focus: border-focus + motion-focus
+- Hover: bg-secondary + motion-hover
+- Focus: 2px border-focus + motion-focus
+
+**Secondary Button**:
+- Height: 40px (medium), Padding: 8px vertical × 16px horizontal
+- Background: bg-secondary, Text: text-primary
+- Border: 1px border-default, Border radius: 12px
+- Icon: 24px (icon-md) left, 12px gap
+- Hover: bg-secondary (darken slightly) + motion-hover
+- Focus: 2px border-focus + motion-focus
 
 **Standard Input**:
 - Height: 44px, Padding: 8px H / 4px V
-- Background: bg-primary, Border: border-default
-- Focus: border-focus (2px accent), shadow-sm
-- Error: border-emphasis (4px) + state-error color
+- Background: bg-primary, Border: 1px border-default
+- Border radius: 12px (corner-button)
+- Focus: 2px border-focus, shadow-sm
+- Error: 2px border-error + state-error color
 
 **Feature Card**:
 - Padding: 24px (space-lg), No border
@@ -827,8 +845,9 @@ Examples:
 **Icon-Only Button**:
 - Size: 24px icon centered
 - Touch target: 48×48px
-- Background: transparent or subtle
-- Focus: 2px border around entire target
+- Background: transparent
+- Border: 1px border-default
+- Focus: 2px border-focus around entire target
 - Required: aria-label="Close"
 
 ---
@@ -904,17 +923,24 @@ import styled from 'styled-components'
 const ButtonStyled = styled.button`
   height: ${props => {
     switch (props.size) {
-      case 'small': return 'var(--ilwon-tap-target-minimum)'
-      case 'large': return '56px'
-      default: return 'var(--ilwon-tap-target-default)'
+      case 'small': return 'var(--ilwon-button-height-sm)'
+      case 'large': return 'var(--ilwon-button-height-lg)'
+      default: return 'var(--ilwon-button-height-md)'
     }
   }};
 
-  padding: var(--ilwon-space-md);
+  padding: ${props => {
+    switch (props.size) {
+      case 'small': return 'var(--ilwon-button-padding-sm)'
+      case 'large': return 'var(--ilwon-button-padding-lg)'
+      default: return 'var(--ilwon-button-padding-md)'
+    }
+  }};
+
   border-radius: var(--ilwon-corner-button);
+  border: 1px solid var(--ilwon-border-default);
   font-size: var(--ilwon-font-size-200);
   font-weight: var(--ilwon-font-weight-medium);
-  border: none;
   cursor: pointer;
   transition: all var(--ilwon-motion-medium) ease-out;
   display: flex;
@@ -925,29 +951,32 @@ const ButtonStyled = styled.button`
   background-color: var(--ilwon-${props => {
     if (props.variant === 'secondary') return 'bg-secondary'
     if (props.variant === 'danger') return 'color-state-error'
-    return 'bg-accent'
+    if (props.variant === 'ghost') return 'bg-primary'
+    return 'bg-primary'
   }});
 
-  color: ${props => props.variant === 'secondary' ? 'var(--ilwon-text-primary)' : 'var(--ilwon-text-inverse)'};
+  color: ${props => props.variant === 'danger' ? 'var(--ilwon-text-inverse)' : 'var(--ilwon-text-primary)'};
+  border: ${props => props.variant === 'ghost' ? 'none' : '1px solid var(--ilwon-border-default)'};
 
   &:hover:not(:disabled) {
-    background-color: ${props => {
-      if (props.variant === 'secondary') return 'var(--ilwon-color-gray-100)'
-      return 'var(--ilwon-bg-accent-hover)'
-    }};
-    box-shadow: var(--ilwon-elevation-raised);
+    background-color: var(--ilwon-bg-secondary);
+    transition: all var(--ilwon-motion-medium) ease-out;
   }
 
   &:focus {
     outline: none;
-    border: 2px solid var(--ilwon-border-accent);
+    border: 2px solid var(--ilwon-border-focus);
+  }
+
+  &:active:not(:disabled) {
+    opacity: 0.95;
   }
 
   &:disabled {
     background-color: var(--ilwon-color-gray-200);
     color: var(--ilwon-color-gray-500);
     cursor: not-allowed;
-    opacity: 0.4;
+    border-color: var(--ilwon-color-gray-300);
   }
 `
 
@@ -1019,12 +1048,12 @@ export function Input({ label, error, icon, helperText, ...props }) {
 
 .input:focus {
   outline: none;
-  border: 2px solid var(--ilwon-border-accent);
+  border: 2px solid var(--ilwon-border-focus);
   box-shadow: var(--ilwon-elevation-raised);
 }
 
 .input.error {
-  border: 4px solid var(--ilwon-color-state-error);
+  border: 2px solid var(--ilwon-color-state-error);
   box-shadow: var(--ilwon-elevation-modal);
 }
 
@@ -1082,32 +1111,29 @@ struct IlwonButton: View {
 
   private var height: CGFloat {
     switch size {
-    case .small: return 44
-    case .medium: return 48
-    case .large: return 56
+    case .small: return 28
+    case .medium: return 40
+    case .large: return 48
     }
   }
 
   private var backgroundColor: Color {
     switch variant {
-    case .primary: return isPressed ? Color(red: 0.776, green: 0.5, blue: 0) : Color(red: 1, green: 0.647, blue: 0)
-    case .secondary: return Color(red: 0.98, green: 0.98, blue: 0.98)
-    case .danger: return Color(red: 0.827, green: 0.184, blue: 0.184)
+    case .primary: return isPressed ? Color(red: 0.96, green: 0.96, blue: 0.96) : Color(red: 1, green: 1, blue: 1)
+    case .secondary: return isPressed ? Color(red: 0.9, green: 0.9, blue: 0.9) : Color(red: 0.98, green: 0.98, blue: 0.98)
+    case .danger: return isPressed ? Color(red: 0.75, green: 0.15, blue: 0.15) : Color(red: 0.827, green: 0.184, blue: 0.184)
     }
   }
 
   private var textColor: Color {
     switch variant {
-    case .primary, .danger: return .white
-    case .secondary: return Color(red: 0.129, green: 0.129, blue: 0.129)
+    case .danger: return .white
+    default: return Color(red: 0.129, green: 0.129, blue: 0.129)
     }
   }
 
   private var borderColor: Color {
-    switch variant {
-    case .secondary: return Color(red: 0.878, green: 0.878, blue: 0.878)
-    default: return .clear
-    }
+    return Color(red: 0.88, green: 0.88, blue: 0.88)
   }
 
   private var shadowColor: Color {
@@ -1153,20 +1179,23 @@ struct IlwonButton: View {
 
 ❌ **NEVER do these:**
 - Use arbitrary z-index values (always use tokens)
-- Use accent color (#FFA500) on disabled buttons
-- Create buttons shorter than 44px
-- Ignore focus visible states
-- Pair orange text with white background (3.2:1 only)
+- Use orange/accent color anywhere in the design
+- Create buttons shorter than 28px (small size)
+- Ignore 2px focus border states
+- Create buttons with radius other than 12px
 - Use functional icons smaller than 16px
-- Create heavy stroke icons (>2px) in Ilwon
+- Create heavy stroke icons (>1.5px) in Ilwon
 
 ✅ **ALWAYS do these:**
-- Include border-focus on all interactive elements
+- Include 2px border-focus on all interactive elements
 - Use 8px grid multiples for all spacing
+- Apply 12px border-radius to all buttons and cards
 - Support prefers-reduced-motion
 - Test with keyboard only (Tab, Enter, Escape)
-- Verify color combinations for AA contrast
-- Touch targets 44-48px
+- Verify color combinations for AA contrast (4.5:1 minimum)
+- Touch targets 44-48px minimum
+- Use border-default (1px) for button default states
+- Use border-focus (#000000) for focused states
 - Motion 150-250ms for smooth feel
 - Pair icons with text when ambiguous
 
@@ -1198,20 +1227,27 @@ your-project/
 
 ```
 // Colors
-bg-primary, bg-secondary, bg-accent
+bg-primary, bg-secondary
 text-primary, text-secondary, text-inverse
-border-default, state-error, state-success
+border-default, border-focus
+state-error, state-success, state-warning
+
+// Button Padding (vertical × horizontal)
+button-padding-sm: 4px × 12px (small buttons)
+button-padding-md: 8px × 16px (medium - DEFAULT)
+button-padding-lg: 12px × 20px (large buttons)
+
+// Button Heights
+button-height-sm: 28px
+button-height-md: 40px (DEFAULT)
+button-height-lg: 48px
 
 // Spacing (all 8px multiples)
 space-md (16px) ← most common
 space-sm (8px), space-lg (24px)
 
-// Sizing (touch targets)
-tap-target-default (48px) ← buttons
-tap-target-minimum (44px) ← inputs
-
 // Radius
-corner-button (8px) ← buttons
+corner-button (12px) ← buttons (UPDATED)
 corner-card (12px) ← cards
 
 // Motion
@@ -1245,9 +1281,10 @@ icon-md (24px) ← standard
 
 ## Version History
 
-| Version | Date | Status |
-|---------|------|--------|
-| 1.0 | 2024-10-22 | Production Ready - Complete Master Reference |
+| Version | Date | Status | Changes |
+|---------|------|--------|---------|
+| 1.1.0 | 2025-10-22 | Production Ready - Updated | Removed orange accent color, changed button radius from 8px to 12px, optimized button padding based on Figma specifications (small: 4×12px, medium: 8×16px, large: 12×20px), updated button heights (28px/40px/48px), changed focus border to black (#000000) |
+| 1.0 | 2024-10-22 | Production Ready | Complete Master Reference - Initial Release |
 
 ---
 

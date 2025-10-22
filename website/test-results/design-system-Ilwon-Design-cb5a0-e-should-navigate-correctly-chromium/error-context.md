@@ -1,0 +1,129 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - link "Ilwon" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - heading "Ilwon" [level=1] [ref=e6]
+        - navigation [ref=e7]:
+          - generic [ref=e8]:
+            - heading "Foundations" [level=2] [ref=e9]
+            - list [ref=e10]:
+              - listitem [ref=e11]:
+                - link "Getting Started" [ref=e12] [cursor=pointer]:
+                  - /url: /foundations
+              - listitem [ref=e13]:
+                - link "Color System" [ref=e14] [cursor=pointer]:
+                  - /url: /foundations/color
+              - listitem [ref=e15]:
+                - link "Typography" [ref=e16] [cursor=pointer]:
+                  - /url: /foundations/typography
+              - listitem [ref=e17]:
+                - link "Spacing" [ref=e18] [cursor=pointer]:
+                  - /url: /foundations/spacing
+              - listitem [ref=e19]:
+                - link "Radius" [ref=e20] [cursor=pointer]:
+                  - /url: /foundations/radius
+              - listitem [ref=e21]:
+                - link "Shadows & Elevation" [ref=e22] [cursor=pointer]:
+                  - /url: /foundations/shadows
+              - listitem [ref=e23]:
+                - link "Motion & Animation" [ref=e24] [cursor=pointer]:
+                  - /url: /foundations/motion
+          - generic [ref=e25]:
+            - heading "Components" [level=2] [ref=e26]
+            - list [ref=e27]:
+              - listitem [ref=e28]:
+                - link "Overview" [ref=e29] [cursor=pointer]:
+                  - /url: /components
+              - listitem [ref=e30]:
+                - link "Button" [ref=e31] [cursor=pointer]:
+                  - /url: /components/button
+              - listitem [ref=e32]:
+                - link "Input" [ref=e33] [cursor=pointer]:
+                  - /url: /components/input
+              - listitem [ref=e34]:
+                - link "Card" [ref=e35] [cursor=pointer]:
+                  - /url: /components/card
+          - generic [ref=e36]:
+            - heading "Tokens" [level=2] [ref=e37]
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - link "Overview" [ref=e40] [cursor=pointer]:
+                  - /url: /tokens
+              - listitem [ref=e41]:
+                - link "Color Tokens" [ref=e42] [cursor=pointer]:
+                  - /url: /tokens/color
+              - listitem [ref=e43]:
+                - link "Spacing Tokens" [ref=e44] [cursor=pointer]:
+                  - /url: /tokens/spacing
+              - listitem [ref=e45]:
+                - link "Typography Tokens" [ref=e46] [cursor=pointer]:
+                  - /url: /tokens/typography
+    - main [ref=e47]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - heading "Ilwon Design System" [level=1] [ref=e51]
+          - paragraph [ref=e52]: A comprehensive, minimalist design system with a black primary color palette, built for multi-platform consistency. Explore foundations, components, and tokens.
+        - generic [ref=e53]:
+          - link "📖 Foundations Learn about design principles, colors, typography, spacing, and other core design values." [ref=e54] [cursor=pointer]:
+            - /url: /foundations
+            - generic [ref=e55]:
+              - generic [ref=e56]: 📖
+              - heading "Foundations" [level=2] [ref=e57]
+              - paragraph [ref=e58]: Learn about design principles, colors, typography, spacing, and other core design values.
+          - link "🧩 Components Explore interactive component showcases with live previews and code examples." [ref=e59] [cursor=pointer]:
+            - /url: /components
+            - generic [ref=e60]:
+              - generic [ref=e61]: 🧩
+              - heading "Components" [level=2] [ref=e62]
+              - paragraph [ref=e63]: Explore interactive component showcases with live previews and code examples.
+          - link "🎨 Tokens Reference all design tokens with copy-to-clipboard functionality and export formats." [ref=e64] [cursor=pointer]:
+            - /url: /tokens
+            - generic [ref=e65]:
+              - generic [ref=e66]: 🎨
+              - heading "Tokens" [level=2] [ref=e67]
+              - paragraph [ref=e68]: Reference all design tokens with copy-to-clipboard functionality and export formats.
+        - generic [ref=e69]:
+          - heading "Key Features" [level=2] [ref=e70]
+          - list [ref=e71]:
+            - listitem [ref=e72]:
+              - generic [ref=e73]: ✓
+              - generic [ref=e74]:
+                - strong [ref=e75]: "Minimalist Design:"
+                - text: Restrained palette with generous whitespace
+            - listitem [ref=e76]:
+              - generic [ref=e77]: ✓
+              - generic [ref=e78]:
+                - strong [ref=e79]: "Accessible:"
+                - text: WCAG AA compliance, keyboard navigation, screen reader support
+            - listitem [ref=e80]:
+              - generic [ref=e81]: ✓
+              - generic [ref=e82]:
+                - strong [ref=e83]: "Consistent:"
+                - text: 8px grid system, semantic tokens, comprehensive guidelines
+            - listitem [ref=e84]:
+              - generic [ref=e85]: ✓
+              - generic [ref=e86]:
+                - strong [ref=e87]: "Multi-Platform:"
+                - text: Web, iOS, Android, and React Native support
+            - listitem [ref=e88]:
+              - generic [ref=e89]: ✓
+              - generic [ref=e90]:
+                - strong [ref=e91]: "Framework-Agnostic:"
+                - text: Works with React, Vue, Angular, and more
+        - generic [ref=e92]:
+          - paragraph [ref=e93]:
+            - strong [ref=e94]: "Version:"
+            - text: 1.1.0
+          - paragraph [ref=e95]:
+            - strong [ref=e96]: "Status:"
+            - text: Production Ready
+          - paragraph [ref=e97]: "Last updated: October 22, 2025"
+  - button "Open Next.js Dev Tools" [ref=e103] [cursor=pointer]:
+    - img [ref=e104]
+  - alert [ref=e107]
+```

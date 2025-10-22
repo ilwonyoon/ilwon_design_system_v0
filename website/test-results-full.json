@@ -1,0 +1,1861 @@
+{
+  "config": {
+    "configFile": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/playwright.config.ts",
+    "rootDir": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "design-system.spec.ts",
+      "file": "design-system.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Ilwon Design System - Comprehensive Testing",
+          "file": "design-system.spec.ts",
+          "line": 39,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Page Load Testing",
+              "file": "design-system.spec.ts",
+              "line": 42,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Home should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 769,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:50.376Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-ac3ebb54c36706bc9704",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Foundations Overview should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 765,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:51.233Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-90ff905cc1a500da4e27",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Color System should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 772,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:52.002Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-295b5e85d1ffdef0308e",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Typography should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 755,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:52.778Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-e3e979eb93be47eb1029",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Spacing should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 741,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:53.537Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-5bfa9f5cbaadb5748a13",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Radius should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 744,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:54.281Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-4d8b56cce7d737a1bbe0",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Shadows & Elevation should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 748,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:55.029Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-7eff49f9151bef702d43",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Motion & Animation should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 761,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:55.781Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-11f325a0b0cb97aa86a1",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Components Overview should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 748,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:56.545Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-7c43daa3d0748e1f5f6a",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Button Component should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 745,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:57.297Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-91383868aea8c4c2d2b8",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Input Component should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 739,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:58.046Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-e8ec5372d9c9881b5637",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Card Component should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 736,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:58.788Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-a855614543351e3764f4",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Tokens Overview should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 742,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:52:59.528Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-3e9fd56ec7a0bdf790e3",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Color Tokens should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 735,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:00.274Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-52fadc96ca323c50e8c9",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Spacing Tokens should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 747,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:01.012Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-11799aadbbfd10366295",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                },
+                {
+                  "title": "Typography Tokens should load successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 749,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:01.763Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-d4f3a90cb1a8bc3b2bd0",
+                  "file": "design-system.spec.ts",
+                  "line": 44,
+                  "column": 11
+                }
+              ]
+            },
+            {
+              "title": "Navigation Functionality",
+              "file": "design-system.spec.ts",
+              "line": 68,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Sidebar should be visible on all pages",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 362,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:02.515Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-91e60911572c2e053a7f",
+                  "file": "design-system.spec.ts",
+                  "line": 69,
+                  "column": 9
+                },
+                {
+                  "title": "All sidebar navigation links should be functional",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 816,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"/foundations\"\u001b[39m\nReceived string:    \u001b[31m\"http://localhost:3000/\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"/foundations\"\u001b[39m\nReceived string:    \u001b[31m\"http://localhost:3000/\"\u001b[39m\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:108:28",
+                            "location": {
+                              "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                              "column": 28,
+                              "line": 108
+                            },
+                            "snippet": "  106 |\n  107 |         // Verify URL changed\n> 108 |         expect(page.url()).toContain(href!);\n      |                            ^\n  109 |\n  110 |         // Verify main content loaded\n  111 |         const mainContent = page.locator('main');"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                                "column": 28,
+                                "line": 108
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"/foundations\"\u001b[39m\nReceived string:    \u001b[31m\"http://localhost:3000/\"\u001b[39m\n\n  106 |\n  107 |         // Verify URL changed\n> 108 |         expect(page.url()).toContain(href!);\n      |                            ^\n  109 |\n  110 |         // Verify main content loaded\n  111 |         const mainContent = page.locator('main');\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:108:28"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:02.880Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-f41c1--links-should-be-functional-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-f41c1--links-should-be-functional-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-f41c1--links-should-be-functional-chromium/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                            "column": 28,
+                            "line": 108
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-ffa09f2eaa5d9f56441a",
+                  "file": "design-system.spec.ts",
+                  "line": 80,
+                  "column": 9
+                },
+                {
+                  "title": "Active navigation highlighting should work correctly",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 794,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:04.004Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-129f9d009f0bff70c894",
+                  "file": "design-system.spec.ts",
+                  "line": 116,
+                  "column": 9
+                },
+                {
+                  "title": "Logo link should navigate to home page",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 967,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:04.892Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-baa65333c0ecba287f82",
+                  "file": "design-system.spec.ts",
+                  "line": 129,
+                  "column": 9
+                },
+                {
+                  "title": "Quick links on home page should navigate correctly",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 747,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('a[href=\"/foundations\"]')\nExpected: visible\nError: strict mode violation: locator('a[href=\"/foundations\"]') resolved to 2 elements:\n    1) <a href=\"/foundations\" class=\"block px-3 py-2 rounded-md text-sm transition-colors text-ilwon-gray-700 hover:bg-ilwon-gray-50\">Getting Started</a> aka getByRole('link', { name: 'Getting Started' })\n    2) <a href=\"/foundations\">…</a> aka getByRole('link', { name: '📖 Foundations Learn about' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href=\"/foundations\"]')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('a[href=\"/foundations\"]')\nExpected: visible\nError: strict mode violation: locator('a[href=\"/foundations\"]') resolved to 2 elements:\n    1) <a href=\"/foundations\" class=\"block px-3 py-2 rounded-md text-sm transition-colors text-ilwon-gray-700 hover:bg-ilwon-gray-50\">Getting Started</a> aka getByRole('link', { name: 'Getting Started' })\n    2) <a href=\"/foundations\">…</a> aka getByRole('link', { name: '📖 Foundations Learn about' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href=\"/foundations\"]')\u001b[22m\n\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:145:37",
+                            "location": {
+                              "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                              "column": 37,
+                              "line": 145
+                            },
+                            "snippet": "  143 |       // Test Foundations card\n  144 |       const foundationsCard = page.locator('a[href=\"/foundations\"]');\n> 145 |       await expect(foundationsCard).toBeVisible({ timeout: 15000 });\n      |                                     ^\n  146 |       await foundationsCard.click();\n  147 |       await page.waitForLoadState('networkidle');\n  148 |       expect(page.url()).toContain('/foundations');"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                                "column": 37,
+                                "line": 145
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('a[href=\"/foundations\"]')\nExpected: visible\nError: strict mode violation: locator('a[href=\"/foundations\"]') resolved to 2 elements:\n    1) <a href=\"/foundations\" class=\"block px-3 py-2 rounded-md text-sm transition-colors text-ilwon-gray-700 hover:bg-ilwon-gray-50\">Getting Started</a> aka getByRole('link', { name: 'Getting Started' })\n    2) <a href=\"/foundations\">…</a> aka getByRole('link', { name: '📖 Foundations Learn about' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href=\"/foundations\"]')\u001b[22m\n\n\n  143 |       // Test Foundations card\n  144 |       const foundationsCard = page.locator('a[href=\"/foundations\"]');\n> 145 |       await expect(foundationsCard).toBeVisible({ timeout: 15000 });\n      |                                     ^\n  146 |       await foundationsCard.click();\n  147 |       await page.waitForLoadState('networkidle');\n  148 |       expect(page.url()).toContain('/foundations');\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:145:37"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:05.863Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-cb5a0-e-should-navigate-correctly-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-cb5a0-e-should-navigate-correctly-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-cb5a0-e-should-navigate-correctly-chromium/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                            "column": 37,
+                            "line": 145
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-a06dae66ce21b1607894",
+                  "file": "design-system.spec.ts",
+                  "line": 139,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Interactive Features Testing",
+              "file": "design-system.spec.ts",
+              "line": 173,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Copy-to-clipboard buttons on Color System page should work",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 5890,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('button:has-text(\"Copy\")').first()\nExpected: \u001b[32m\"✓\"\u001b[39m\nReceived: \u001b[31m\"Copy\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('button:has-text(\"Copy\")').first()\u001b[22m\n\u001b[2m    9 × locator resolved to <button title=\"Copy hex value\" class=\"px-3 py-1 text-xs rounded-md border border-ilwon-gray-300 text-ilwon-gray-700 hover:bg-ilwon-gray-50 transition-colors\">Copy</button>\u001b[22m\n\u001b[2m      - unexpected value \"Copy\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('button:has-text(\"Copy\")').first()\nExpected: \u001b[32m\"✓\"\u001b[39m\nReceived: \u001b[31m\"Copy\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('button:has-text(\"Copy\")').first()\u001b[22m\n\u001b[2m    9 × locator resolved to <button title=\"Copy hex value\" class=\"px-3 py-1 text-xs rounded-md border border-ilwon-gray-300 text-ilwon-gray-700 hover:bg-ilwon-gray-50 transition-colors\">Copy</button>\u001b[22m\n\u001b[2m      - unexpected value \"Copy\"\u001b[22m\n\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:198:37",
+                            "location": {
+                              "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                              "column": 37,
+                              "line": 198
+                            },
+                            "snippet": "  196 |\n  197 |       // Check if button shows success state\n> 198 |       await expect(firstCopyButton).toHaveText('✓', { timeout: 5000 });\n      |                                     ^\n  199 |\n  200 |       // Verify clipboard content\n  201 |       const clipboardContent = await page.evaluate(() => navigator.clipboard.readText());"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                                "column": 37,
+                                "line": 198
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('button:has-text(\"Copy\")').first()\nExpected: \u001b[32m\"✓\"\u001b[39m\nReceived: \u001b[31m\"Copy\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('button:has-text(\"Copy\")').first()\u001b[22m\n\u001b[2m    9 × locator resolved to <button title=\"Copy hex value\" class=\"px-3 py-1 text-xs rounded-md border border-ilwon-gray-300 text-ilwon-gray-700 hover:bg-ilwon-gray-50 transition-colors\">Copy</button>\u001b[22m\n\u001b[2m      - unexpected value \"Copy\"\u001b[22m\n\n\n  196 |\n  197 |       // Check if button shows success state\n> 198 |       await expect(firstCopyButton).toHaveText('✓', { timeout: 5000 });\n      |                                     ^\n  199 |\n  200 |       // Verify clipboard content\n  201 |       const clipboardContent = await page.evaluate(() => navigator.clipboard.readText());\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:198:37"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:06.925Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-a70e8-lor-System-page-should-work-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-a70e8-lor-System-page-should-work-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-a70e8-lor-System-page-should-work-chromium/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                            "column": 37,
+                            "line": 198
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-07dcdb8e33fb0c67b0a8",
+                  "file": "design-system.spec.ts",
+                  "line": 174,
+                  "column": 9
+                },
+                {
+                  "title": "Copy buttons should copy correct values (hex vs CSS variable)",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3393,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:13.247Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-6b00e4de7cc818b179ff",
+                  "file": "design-system.spec.ts",
+                  "line": 209,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Responsive Design Testing",
+              "file": "design-system.spec.ts",
+              "line": 238,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Mobile (375x667) - Layout should be responsive",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 736,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:16.760Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-396f7be8e30a163cb12b",
+                  "file": "design-system.spec.ts",
+                  "line": 240,
+                  "column": 11
+                },
+                {
+                  "title": "Mobile (375x667) - Color page should display color swatches correctly",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 760,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:17.500Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-dba9154b8bdbff953134",
+                  "file": "design-system.spec.ts",
+                  "line": 266,
+                  "column": 11
+                },
+                {
+                  "title": "Mobile (375x667) - Grid layouts should adapt appropriately",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 15953,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.grid.grid-cols-1')\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid.grid-cols-1')\u001b[22m\n\u001b[2m    19 × locator resolved to <section class=\"grid grid-cols-1 md:grid-cols-3 gap-6 mt-12\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.grid.grid-cols-1')\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid.grid-cols-1')\u001b[22m\n\u001b[2m    19 × locator resolved to <section class=\"grid grid-cols-1 md:grid-cols-3 gap-6 mt-12\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:294:37",
+                            "location": {
+                              "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                              "column": 37,
+                              "line": 294
+                            },
+                            "snippet": "  292 |         // Check quick links grid - wait for it to be visible first\n  293 |         const gridContainer = page.locator('.grid.grid-cols-1');\n> 294 |         await expect(gridContainer).toBeVisible({ timeout: 15000 });\n      |                                     ^\n  295 |\n  296 |         // Get grid items\n  297 |         const gridItems = gridContainer.locator('a');"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                                "column": 37,
+                                "line": 294
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.grid.grid-cols-1')\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.grid.grid-cols-1')\u001b[22m\n\u001b[2m    19 × locator resolved to <section class=\"grid grid-cols-1 md:grid-cols-3 gap-6 mt-12\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  292 |         // Check quick links grid - wait for it to be visible first\n  293 |         const gridContainer = page.locator('.grid.grid-cols-1');\n> 294 |         await expect(gridContainer).toBeVisible({ timeout: 15000 });\n      |                                     ^\n  295 |\n  296 |         // Get grid items\n  297 |         const gridItems = gridContainer.locator('a');\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:294:37"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:18.264Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-4cb34--should-adapt-appropriately-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-4cb34--should-adapt-appropriately-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-4cb34--should-adapt-appropriately-chromium/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                            "column": 37,
+                            "line": 294
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-909eda33a380aa9b4d22",
+                  "file": "design-system.spec.ts",
+                  "line": 287,
+                  "column": 11
+                },
+                {
+                  "title": "Tablet (768x1024) - Layout should be responsive",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 771,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:34.530Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-4080902c42db14be67bc",
+                  "file": "design-system.spec.ts",
+                  "line": 240,
+                  "column": 11
+                },
+                {
+                  "title": "Tablet (768x1024) - Color page should display color swatches correctly",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 771,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:35.394Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-e73c9a2f0bcc47bb7c86",
+                  "file": "design-system.spec.ts",
+                  "line": 266,
+                  "column": 11
+                },
+                {
+                  "title": "Tablet (768x1024) - Grid layouts should adapt appropriately",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 733,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:36.169Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-1d55c355a9c4727867d6",
+                  "file": "design-system.spec.ts",
+                  "line": 287,
+                  "column": 11
+                },
+                {
+                  "title": "Desktop (1920x1080) - Layout should be responsive",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 755,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:36.906Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-d106bbdfe64424c08dcb",
+                  "file": "design-system.spec.ts",
+                  "line": 240,
+                  "column": 11
+                },
+                {
+                  "title": "Desktop (1920x1080) - Color page should display color swatches correctly",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 793,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:37.666Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-220d380ffbed0a2ee8dc",
+                  "file": "design-system.spec.ts",
+                  "line": 266,
+                  "column": 11
+                },
+                {
+                  "title": "Desktop (1920x1080) - Grid layouts should adapt appropriately",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 746,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:38.463Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-6abcfc06dce4af2ee5e4",
+                  "file": "design-system.spec.ts",
+                  "line": 287,
+                  "column": 11
+                }
+              ]
+            },
+            {
+              "title": "Content Rendering",
+              "file": "design-system.spec.ts",
+              "line": 305,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Home page should display all key sections",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 760,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('h2:has-text(\"Foundations\")')\nExpected: visible\nError: strict mode violation: locator('h2:has-text(\"Foundations\")') resolved to 2 elements:\n    1) <h2 class=\"text-sm font-bold text-ilwon-gray-900 uppercase tracking-wide mb-3\">Foundations</h2> aka getByRole('navigation').getByRole('heading', { name: 'Foundations' })\n    2) <h2 class=\"text-2xl font-bold mb-3 text-ilwon-black\">Foundations</h2> aka getByRole('link', { name: '📖 Foundations Learn about' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('h2:has-text(\"Foundations\")')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('h2:has-text(\"Foundations\")')\nExpected: visible\nError: strict mode violation: locator('h2:has-text(\"Foundations\")') resolved to 2 elements:\n    1) <h2 class=\"text-sm font-bold text-ilwon-gray-900 uppercase tracking-wide mb-3\">Foundations</h2> aka getByRole('navigation').getByRole('heading', { name: 'Foundations' })\n    2) <h2 class=\"text-2xl font-bold mb-3 text-ilwon-black\">Foundations</h2> aka getByRole('link', { name: '📖 Foundations Learn about' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('h2:has-text(\"Foundations\")')\u001b[22m\n\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:314:64",
+                            "location": {
+                              "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                              "column": 64,
+                              "line": 314
+                            },
+                            "snippet": "  312 |\n  313 |       // Quick links - use more specific selectors\n> 314 |       await expect(page.locator('h2:has-text(\"Foundations\")')).toBeVisible({ timeout: 15000 });\n      |                                                                ^\n  315 |       await expect(page.locator('h2:has-text(\"Components\")')).toBeVisible({ timeout: 15000 });\n  316 |       await expect(page.locator('h2:has-text(\"Tokens\")')).toBeVisible({ timeout: 15000 });\n  317 |"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                                "column": 64,
+                                "line": 314
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('h2:has-text(\"Foundations\")')\nExpected: visible\nError: strict mode violation: locator('h2:has-text(\"Foundations\")') resolved to 2 elements:\n    1) <h2 class=\"text-sm font-bold text-ilwon-gray-900 uppercase tracking-wide mb-3\">Foundations</h2> aka getByRole('navigation').getByRole('heading', { name: 'Foundations' })\n    2) <h2 class=\"text-2xl font-bold mb-3 text-ilwon-black\">Foundations</h2> aka getByRole('link', { name: '📖 Foundations Learn about' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('h2:has-text(\"Foundations\")')\u001b[22m\n\n\n  312 |\n  313 |       // Quick links - use more specific selectors\n> 314 |       await expect(page.locator('h2:has-text(\"Foundations\")')).toBeVisible({ timeout: 15000 });\n      |                                                                ^\n  315 |       await expect(page.locator('h2:has-text(\"Components\")')).toBeVisible({ timeout: 15000 });\n  316 |       await expect(page.locator('h2:has-text(\"Tokens\")')).toBeVisible({ timeout: 15000 });\n  317 |\n    at /Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts:314:64"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:39.212Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-4071d-ld-display-all-key-sections-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-4071d-ld-display-all-key-sections-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/test-results/design-system-Ilwon-Design-4071d-ld-display-all-key-sections-chromium/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/ilwonyoon/ilwon_design_system_test/ilwon_design_system_v0/website/tests/design-system.spec.ts",
+                            "column": 64,
+                            "line": 314
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-4027839fc1db1145ec59",
+                  "file": "design-system.spec.ts",
+                  "line": 306,
+                  "column": 9
+                },
+                {
+                  "title": "Color System page should display all color sections",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 788,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:40.275Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-10b4f0db0d7a7bab1609",
+                  "file": "design-system.spec.ts",
+                  "line": 325,
+                  "column": 9
+                },
+                {
+                  "title": "Code examples should be properly formatted",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 765,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:41.170Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-4f7c1fc57b84883098ad",
+                  "file": "design-system.spec.ts",
+                  "line": 342,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Console Errors and Browser Issues",
+              "file": "design-system.spec.ts",
+              "line": 360,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Pages should load without console errors",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2660,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:41.940Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-73703129fb35f40f38cf",
+                  "file": "design-system.spec.ts",
+                  "line": 361,
+                  "column": 9
+                },
+                {
+                  "title": "No network request failures",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1395,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:44.604Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-4eee1c3745f9349a0dd7",
+                  "file": "design-system.spec.ts",
+                  "line": 398,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Basic Accessibility Testing",
+              "file": "design-system.spec.ts",
+              "line": 421,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Pages should have proper document structure",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 770,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:46.004Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-bc7f54b728ec464380b2",
+                  "file": "design-system.spec.ts",
+                  "line": 422,
+                  "column": 9
+                },
+                {
+                  "title": "Interactive elements should be keyboard accessible",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 749,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:46.778Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-8c3919fc7a1fba9c26d9",
+                  "file": "design-system.spec.ts",
+                  "line": 440,
+                  "column": 9
+                },
+                {
+                  "title": "Images and visual elements should have proper attributes",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 774,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:47.531Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-bd76c38498519f8528de",
+                  "file": "design-system.spec.ts",
+                  "line": 455,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Basic Performance Checks",
+              "file": "design-system.spec.ts",
+              "line": 471,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Pages should load within reasonable time",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 764,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:48.310Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-d7bb08dc3d7b59e8c9dd",
+                  "file": "design-system.spec.ts",
+                  "line": 472,
+                  "column": 9
+                },
+                {
+                  "title": "Navigation between pages should be fast",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 770,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:49.079Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-3e4b1e60a268ebac0d99",
+                  "file": "design-system.spec.ts",
+                  "line": 484,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Form Testing",
+              "file": "design-system.spec.ts",
+              "line": 501,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Search or input fields should work if present",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 737,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "No input fields found on components/input page\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:49.853Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-b61bb1519c3c60c83820",
+                  "file": "design-system.spec.ts",
+                  "line": 502,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Meta Information",
+              "file": "design-system.spec.ts",
+              "line": 525,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "Home page should have proper meta tags",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 363,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-10-22T05:53:50.594Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "cb9959aea8a42eda7d1c-f58c6bd688ecb1d3840e",
+                  "file": "design-system.spec.ts",
+                  "line": 526,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-22T05:52:50.084Z",
+    "duration": 60905.967000000004,
+    "expected": 39,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

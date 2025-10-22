@@ -1,0 +1,401 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - link "Ilwon" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - heading "Ilwon" [level=1] [ref=e6]
+        - navigation [ref=e7]:
+          - generic [ref=e8]:
+            - heading "Foundations" [level=2] [ref=e9]
+            - list [ref=e10]:
+              - listitem [ref=e11]:
+                - link "Getting Started" [ref=e12] [cursor=pointer]:
+                  - /url: /foundations
+              - listitem [ref=e13]:
+                - link "Color System" [ref=e14] [cursor=pointer]:
+                  - /url: /foundations/color
+              - listitem [ref=e15]:
+                - link "Typography" [ref=e16] [cursor=pointer]:
+                  - /url: /foundations/typography
+              - listitem [ref=e17]:
+                - link "Spacing" [ref=e18] [cursor=pointer]:
+                  - /url: /foundations/spacing
+              - listitem [ref=e19]:
+                - link "Radius" [ref=e20] [cursor=pointer]:
+                  - /url: /foundations/radius
+              - listitem [ref=e21]:
+                - link "Shadows & Elevation" [ref=e22] [cursor=pointer]:
+                  - /url: /foundations/shadows
+              - listitem [ref=e23]:
+                - link "Motion & Animation" [ref=e24] [cursor=pointer]:
+                  - /url: /foundations/motion
+          - generic [ref=e25]:
+            - heading "Components" [level=2] [ref=e26]
+            - list [ref=e27]:
+              - listitem [ref=e28]:
+                - link "Overview" [ref=e29] [cursor=pointer]:
+                  - /url: /components
+              - listitem [ref=e30]:
+                - link "Button" [ref=e31] [cursor=pointer]:
+                  - /url: /components/button
+              - listitem [ref=e32]:
+                - link "Input" [ref=e33] [cursor=pointer]:
+                  - /url: /components/input
+              - listitem [ref=e34]:
+                - link "Card" [ref=e35] [cursor=pointer]:
+                  - /url: /components/card
+          - generic [ref=e36]:
+            - heading "Tokens" [level=2] [ref=e37]
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - link "Overview" [ref=e40] [cursor=pointer]:
+                  - /url: /tokens
+              - listitem [ref=e41]:
+                - link "Color Tokens" [ref=e42] [cursor=pointer]:
+                  - /url: /tokens/color
+              - listitem [ref=e43]:
+                - link "Spacing Tokens" [ref=e44] [cursor=pointer]:
+                  - /url: /tokens/spacing
+              - listitem [ref=e45]:
+                - link "Typography Tokens" [ref=e46] [cursor=pointer]:
+                  - /url: /tokens/typography
+    - main [ref=e47]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - heading "Color System" [level=1] [ref=e51]
+          - paragraph [ref=e52]: "The Ilwon Design System uses a minimalist black primary palette with a neutral grayscale system. Colors are organized into three categories: primitives (foundational colors), states (semantic meaning), and semantic tokens (intent-based usage)."
+        - generic [ref=e53]:
+          - heading "About This Color System" [level=2] [ref=e54]
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - generic [ref=e57]: •
+              - generic [ref=e58]:
+                - strong [ref=e59]: "Minimalist:"
+                - text: Black primary color with supporting grayscale palette
+            - listitem [ref=e60]:
+              - generic [ref=e61]: •
+              - generic [ref=e62]:
+                - strong [ref=e63]: "Accessible:"
+                - text: All colors meet WCAG AAA contrast ratios for text and UI
+            - listitem [ref=e64]:
+              - generic [ref=e65]: •
+              - generic [ref=e66]:
+                - strong [ref=e67]: "Semantic:"
+                - text: Each color has a clear purpose in the interface
+            - listitem [ref=e68]:
+              - generic [ref=e69]: •
+              - generic [ref=e70]:
+                - strong [ref=e71]: "CSS Variables:"
+                - text: All colors available as custom properties for dynamic theming
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - heading "Primitive Colors" [level=2] [ref=e74]
+            - paragraph [ref=e75]: Foundation colors used throughout the design system. These are the base palette from which semantic colors are derived.
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - generic "#FFFFFF" [ref=e78]
+              - generic [ref=e79]:
+                - heading "White" [level=3] [ref=e80]
+                - paragraph [ref=e81]: Primary light background
+                - generic [ref=e82]:
+                  - generic [ref=e83]:
+                    - code [ref=e84]: "#FFFFFF"
+                    - button "Copy" [active] [ref=e85] [cursor=pointer]
+                  - generic [ref=e86]:
+                    - code [ref=e87]: var(--ilwon-color-white)
+                    - button "Copy" [ref=e88] [cursor=pointer]
+            - generic [ref=e89]:
+              - generic "#000000" [ref=e90]
+              - generic [ref=e91]:
+                - heading "Black" [level=3] [ref=e92]
+                - paragraph [ref=e93]: Primary text and borders
+                - generic [ref=e94]:
+                  - generic [ref=e95]:
+                    - code [ref=e96]: "#000000"
+                    - button "Copy" [ref=e97] [cursor=pointer]
+                  - generic [ref=e98]:
+                    - code [ref=e99]: var(--ilwon-color-black)
+                    - button "Copy" [ref=e100] [cursor=pointer]
+            - generic [ref=e101]:
+              - generic "#FAFAFA" [ref=e102]
+              - generic [ref=e103]:
+                - heading "Gray 50" [level=3] [ref=e104]
+                - paragraph [ref=e105]: Subtle background
+                - generic [ref=e106]:
+                  - generic [ref=e107]:
+                    - code [ref=e108]: "#FAFAFA"
+                    - button "Copy" [ref=e109] [cursor=pointer]
+                  - generic [ref=e110]:
+                    - code [ref=e111]: var(--ilwon-color-gray-50)
+                    - button "Copy" [ref=e112] [cursor=pointer]
+            - generic [ref=e113]:
+              - generic "#F5F5F5" [ref=e114]
+              - generic [ref=e115]:
+                - heading "Gray 100" [level=3] [ref=e116]
+                - paragraph [ref=e117]: Light background
+                - generic [ref=e118]:
+                  - generic [ref=e119]:
+                    - code [ref=e120]: "#F5F5F5"
+                    - button "Copy" [ref=e121] [cursor=pointer]
+                  - generic [ref=e122]:
+                    - code [ref=e123]: var(--ilwon-color-gray-100)
+                    - button "Copy" [ref=e124] [cursor=pointer]
+            - generic [ref=e125]:
+              - generic "#EEEEEE" [ref=e126]
+              - generic [ref=e127]:
+                - heading "Gray 200" [level=3] [ref=e128]
+                - paragraph [ref=e129]: Light border
+                - generic [ref=e130]:
+                  - generic [ref=e131]:
+                    - code [ref=e132]: "#EEEEEE"
+                    - button "Copy" [ref=e133] [cursor=pointer]
+                  - generic [ref=e134]:
+                    - code [ref=e135]: var(--ilwon-color-gray-200)
+                    - button "Copy" [ref=e136] [cursor=pointer]
+            - generic [ref=e137]:
+              - generic "#E0E0E0" [ref=e138]
+              - generic [ref=e139]:
+                - heading "Gray 300" [level=3] [ref=e140]
+                - paragraph [ref=e141]: Default border
+                - generic [ref=e142]:
+                  - generic [ref=e143]:
+                    - code [ref=e144]: "#E0E0E0"
+                    - button "Copy" [ref=e145] [cursor=pointer]
+                  - generic [ref=e146]:
+                    - code [ref=e147]: var(--ilwon-color-gray-300)
+                    - button "Copy" [ref=e148] [cursor=pointer]
+            - generic [ref=e149]:
+              - generic "#BDBDBD" [ref=e150]
+              - generic [ref=e151]:
+                - heading "Gray 400" [level=3] [ref=e152]
+                - paragraph [ref=e153]: Disabled state
+                - generic [ref=e154]:
+                  - generic [ref=e155]:
+                    - code [ref=e156]: "#BDBDBD"
+                    - button "Copy" [ref=e157] [cursor=pointer]
+                  - generic [ref=e158]:
+                    - code [ref=e159]: var(--ilwon-color-gray-400)
+                    - button "Copy" [ref=e160] [cursor=pointer]
+            - generic [ref=e161]:
+              - generic "#9E9E9E" [ref=e162]
+              - generic [ref=e163]:
+                - heading "Gray 500" [level=3] [ref=e164]
+                - paragraph [ref=e165]: Medium gray
+                - generic [ref=e166]:
+                  - generic [ref=e167]:
+                    - code [ref=e168]: "#9E9E9E"
+                    - button "Copy" [ref=e169] [cursor=pointer]
+                  - generic [ref=e170]:
+                    - code [ref=e171]: var(--ilwon-color-gray-500)
+                    - button "Copy" [ref=e172] [cursor=pointer]
+            - generic [ref=e173]:
+              - generic "#757575" [ref=e174]
+              - generic [ref=e175]:
+                - heading "Gray 600" [level=3] [ref=e176]
+                - paragraph [ref=e177]: Secondary text
+                - generic [ref=e178]:
+                  - generic [ref=e179]:
+                    - code [ref=e180]: "#757575"
+                    - button "Copy" [ref=e181] [cursor=pointer]
+                  - generic [ref=e182]:
+                    - code [ref=e183]: var(--ilwon-color-gray-600)
+                    - button "Copy" [ref=e184] [cursor=pointer]
+            - generic [ref=e185]:
+              - generic "#616161" [ref=e186]
+              - generic [ref=e187]:
+                - heading "Gray 700" [level=3] [ref=e188]
+                - paragraph [ref=e189]: Secondary text dark
+                - generic [ref=e190]:
+                  - generic [ref=e191]:
+                    - code [ref=e192]: "#616161"
+                    - button "Copy" [ref=e193] [cursor=pointer]
+                  - generic [ref=e194]:
+                    - code [ref=e195]: var(--ilwon-color-gray-700)
+                    - button "Copy" [ref=e196] [cursor=pointer]
+            - generic [ref=e197]:
+              - generic "#424242" [ref=e198]
+              - generic [ref=e199]:
+                - heading "Gray 800" [level=3] [ref=e200]
+                - paragraph [ref=e201]: Dark text
+                - generic [ref=e202]:
+                  - generic [ref=e203]:
+                    - code [ref=e204]: "#424242"
+                    - button "Copy" [ref=e205] [cursor=pointer]
+                  - generic [ref=e206]:
+                    - code [ref=e207]: var(--ilwon-color-gray-800)
+                    - button "Copy" [ref=e208] [cursor=pointer]
+            - generic [ref=e209]:
+              - generic "#212121" [ref=e210]
+              - generic [ref=e211]:
+                - heading "Gray 900" [level=3] [ref=e212]
+                - paragraph [ref=e213]: Primary text dark
+                - generic [ref=e214]:
+                  - generic [ref=e215]:
+                    - code [ref=e216]: "#212121"
+                    - button "Copy" [ref=e217] [cursor=pointer]
+                  - generic [ref=e218]:
+                    - code [ref=e219]: var(--ilwon-color-gray-900)
+                    - button "Copy" [ref=e220] [cursor=pointer]
+        - generic [ref=e221]:
+          - generic [ref=e222]:
+            - heading "State Colors" [level=2] [ref=e223]
+            - paragraph [ref=e224]: Colors used for communicating different states and statuses to users.
+          - generic [ref=e225]:
+            - generic [ref=e226]:
+              - generic "#007A33" [ref=e227]
+              - generic [ref=e228]:
+                - heading "Success" [level=3] [ref=e229]
+                - paragraph [ref=e230]: Positive actions and confirmations
+                - generic [ref=e231]:
+                  - generic [ref=e232]:
+                    - code [ref=e233]: "#007A33"
+                    - button "Copy" [ref=e234] [cursor=pointer]
+                  - generic [ref=e235]:
+                    - code [ref=e236]: var(--ilwon-color-state-success)
+                    - button "Copy" [ref=e237] [cursor=pointer]
+            - generic [ref=e238]:
+              - generic "#E07A1E" [ref=e239]
+              - generic [ref=e240]:
+                - heading "Warning" [level=3] [ref=e241]
+                - paragraph [ref=e242]: Cautions and warnings
+                - generic [ref=e243]:
+                  - generic [ref=e244]:
+                    - code [ref=e245]: "#E07A1E"
+                    - button "Copy" [ref=e246] [cursor=pointer]
+                  - generic [ref=e247]:
+                    - code [ref=e248]: var(--ilwon-color-state-warning)
+                    - button "Copy" [ref=e249] [cursor=pointer]
+            - generic [ref=e250]:
+              - generic "#D32F2F" [ref=e251]
+              - generic [ref=e252]:
+                - heading "Error" [level=3] [ref=e253]
+                - paragraph [ref=e254]: Errors and destructive actions
+                - generic [ref=e255]:
+                  - generic [ref=e256]:
+                    - code [ref=e257]: "#D32F2F"
+                    - button "Copy" [ref=e258] [cursor=pointer]
+                  - generic [ref=e259]:
+                    - code [ref=e260]: var(--ilwon-color-state-error)
+                    - button "Copy" [ref=e261] [cursor=pointer]
+        - generic [ref=e262]:
+          - generic [ref=e263]:
+            - heading "Semantic Colors" [level=2] [ref=e264]
+            - paragraph [ref=e265]: Intent-based colors that adapt to their context. These are used for specific UI purposes.
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - generic "#FFFFFF" [ref=e268]
+              - generic [ref=e269]:
+                - heading "Background Primary" [level=3] [ref=e270]
+                - paragraph [ref=e271]: Main content background
+                - generic [ref=e272]:
+                  - generic [ref=e273]:
+                    - code [ref=e274]: "#FFFFFF"
+                    - button "Copy" [ref=e275] [cursor=pointer]
+                  - generic [ref=e276]:
+                    - code [ref=e277]: var(--ilwon-bg-primary)
+                    - button "Copy" [ref=e278] [cursor=pointer]
+            - generic [ref=e279]:
+              - generic "#FAFAFA" [ref=e280]
+              - generic [ref=e281]:
+                - heading "Background Secondary" [level=3] [ref=e282]
+                - paragraph [ref=e283]: Subtle background areas
+                - generic [ref=e284]:
+                  - generic [ref=e285]:
+                    - code [ref=e286]: "#FAFAFA"
+                    - button "Copy" [ref=e287] [cursor=pointer]
+                  - generic [ref=e288]:
+                    - code [ref=e289]: var(--ilwon-bg-secondary)
+                    - button "Copy" [ref=e290] [cursor=pointer]
+            - generic [ref=e291]:
+              - generic "#212121" [ref=e292]
+              - generic [ref=e293]:
+                - heading "Text Primary" [level=3] [ref=e294]
+                - paragraph [ref=e295]: Main body text
+                - generic [ref=e296]:
+                  - generic [ref=e297]:
+                    - code [ref=e298]: "#212121"
+                    - button "Copy" [ref=e299] [cursor=pointer]
+                  - generic [ref=e300]:
+                    - code [ref=e301]: var(--ilwon-text-primary)
+                    - button "Copy" [ref=e302] [cursor=pointer]
+            - generic [ref=e303]:
+              - generic "#616161" [ref=e304]
+              - generic [ref=e305]:
+                - heading "Text Secondary" [level=3] [ref=e306]
+                - paragraph [ref=e307]: Supporting text
+                - generic [ref=e308]:
+                  - generic [ref=e309]:
+                    - code [ref=e310]: "#616161"
+                    - button "Copy" [ref=e311] [cursor=pointer]
+                  - generic [ref=e312]:
+                    - code [ref=e313]: var(--ilwon-text-secondary)
+                    - button "Copy" [ref=e314] [cursor=pointer]
+            - generic [ref=e315]:
+              - generic "#FFFFFF" [ref=e316]
+              - generic [ref=e317]:
+                - heading "Text Inverse" [level=3] [ref=e318]
+                - paragraph [ref=e319]: Text on dark backgrounds
+                - generic [ref=e320]:
+                  - generic [ref=e321]:
+                    - code [ref=e322]: "#FFFFFF"
+                    - button "Copy" [ref=e323] [cursor=pointer]
+                  - generic [ref=e324]:
+                    - code [ref=e325]: var(--ilwon-text-inverse)
+                    - button "Copy" [ref=e326] [cursor=pointer]
+            - generic [ref=e327]:
+              - generic "#E0E0E0" [ref=e328]
+              - generic [ref=e329]:
+                - heading "Border Default" [level=3] [ref=e330]
+                - paragraph [ref=e331]: Standard borders
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - code [ref=e334]: "#E0E0E0"
+                    - button "Copy" [ref=e335] [cursor=pointer]
+                  - generic [ref=e336]:
+                    - code [ref=e337]: var(--ilwon-border-default)
+                    - button "Copy" [ref=e338] [cursor=pointer]
+            - generic [ref=e339]:
+              - generic "#000000" [ref=e340]
+              - generic [ref=e341]:
+                - heading "Border Focus" [level=3] [ref=e342]
+                - paragraph [ref=e343]: Focus and interaction states
+                - generic [ref=e344]:
+                  - generic [ref=e345]:
+                    - code [ref=e346]: "#000000"
+                    - button "Copy" [ref=e347] [cursor=pointer]
+                  - generic [ref=e348]:
+                    - code [ref=e349]: var(--ilwon-border-focus)
+                    - button "Copy" [ref=e350] [cursor=pointer]
+        - generic [ref=e351]:
+          - heading "Usage Guide" [level=2] [ref=e352]
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - heading "Using CSS Variables" [level=3] [ref=e355]
+              - generic [ref=e356]: "/* In your CSS or inline styles */ .button { background-color: var(--ilwon-bg-primary); color: var(--ilwon-text-primary); border: 1px solid var(--ilwon-border-default); } .button:focus { border-color: var(--ilwon-border-focus); }"
+            - generic [ref=e357]:
+              - heading "Using Tailwind Classes" [level=3] [ref=e358]
+              - generic [ref=e359]: <!-- Using Tailwind utility classes --> <div className="bg-ilwon-white text-ilwon-gray-900 border border-ilwon-gray-300"> <h1 className="text-ilwon-gray-900">Heading</h1> <p className="text-ilwon-gray-700">Supporting text</p> </div>
+        - generic [ref=e360]:
+          - heading "Accessibility" [level=2] [ref=e361]
+          - paragraph [ref=e362]: All color combinations in this palette have been carefully selected to meet WCAG AAA standards for contrast ratios. When using colors, ensure sufficient contrast between text and background colors.
+          - generic [ref=e363]:
+            - generic [ref=e364]:
+              - heading "Text on Light" [level=3] [ref=e365]
+              - paragraph [ref=e366]: Use Gray 900 for main text on white/light backgrounds
+              - generic [ref=e367]: Example text
+            - generic [ref=e368]:
+              - heading "Text on Dark" [level=3] [ref=e369]
+              - paragraph [ref=e370]: Use White for text on black/dark backgrounds
+              - generic [ref=e371]: Example text
+            - generic [ref=e372]:
+              - heading "Focus States" [level=3] [ref=e373]
+              - paragraph [ref=e374]: Use Black (Border Focus) for focus indicators
+              - generic [ref=e375]: Focused element
+  - button "Open Next.js Dev Tools" [ref=e381] [cursor=pointer]:
+    - img [ref=e382]
+  - alert [ref=e385]
+```
