@@ -1,0 +1,50 @@
+# Dependencies and build artifacts
+node_modules
+.next
+dist
+build
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.vercel
+
+# Testing
+test-results
+playwright-report
+coverage
+
+# Documentation and reports
+TEST_REPORT.md
+*.md.backup
+
+# Git
+.git
+.gitignore
+.gitkeep
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package manager lock files (optional - Vercel manages these)
+# Uncomment if you want to reduce deployment size
+# pnpm-lock.yaml
+# yarn.lock
+
+# Local development
+.npmrc
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
